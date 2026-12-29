@@ -1,0 +1,7 @@
+nss-3.124.0-5.el9_6
+nss-softokn-3.124.0-5.el9_6
+nss-softokn-freebl-3.124.0-5.el9_6
+nss-util-3.124.0-5.el9_6
+openssl-libs-3.5.9-1.el9_9
+openssl-fips-provider-3.0.7-11.el9_8
+crypto-policies-20260714-1.git65b74f7.el9
